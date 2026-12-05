@@ -26,7 +26,7 @@ notify = { version = "8.2", optional = true }
 libc = "0.2"
 
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = ["Win32_System_Console", "Win32_System_Threading"] }
+windows-sys = { version = "0.101", features = ["Win32_System_Console", "Win32_System_Threading"] }
 
 [build-dependencies]
 bindgen = { version = "0.73", optional = true }
